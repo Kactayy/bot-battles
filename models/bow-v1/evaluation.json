@@ -1,0 +1,435 @@
+{
+  "method": "Scripted demonstrations, behaviour cloning, then PPO with demonstration regularization",
+  "trainingSeeds": [
+    7,
+    19,
+    31
+  ],
+  "validationSeeds": [
+    20000,
+    20011
+  ],
+  "testSeeds": [
+    50000,
+    50031
+  ],
+  "benchmark": {
+    "decisions": 49152,
+    "seconds": 2.5708956000007674,
+    "simulationTicksPerSecond": 76474.51728492643,
+    "aggregateRealtimeEquivalent": 1274.5752880821071,
+    "batchSize": 32,
+    "includesBridgeOverhead": true
+  },
+  "runs": [
+    {
+      "seed": 7,
+      "selectedStage": "behaviour-cloning+ppo",
+      "ppoDecisions": 65536,
+      "baselineValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 12,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 120.0,
+          "accuracy": 0.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 12,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 120.0,
+          "accuracy": 0.0
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 0,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 100.0,
+          "meanSeconds": 8.56,
+          "accuracy": 0.0
+        }
+      },
+      "clonedValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.84,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 4.94,
+          "accuracy": 0.8
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 21.08,
+          "meanSeconds": 4.64,
+          "accuracy": 0.8372
+        }
+      },
+      "ppoValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.86,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 4.96,
+          "accuracy": 0.8
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 18.08,
+          "meanSeconds": 4.53,
+          "accuracy": 0.8571
+        }
+      },
+      "heldOutTest": {
+        "stationary": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.89,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 5.55,
+          "accuracy": 0.7218
+        },
+        "sparring": {
+          "matches": 32,
+          "wins": 31,
+          "draws": 1,
+          "winRate": 0.96875,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 28.19,
+          "meanSeconds": 4.75,
+          "accuracy": 0.8136
+        }
+      }
+    },
+    {
+      "seed": 19,
+      "selectedStage": "behaviour-cloning+ppo",
+      "ppoDecisions": 65536,
+      "baselineValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 12,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 120.0,
+          "accuracy": 0.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 12,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 120.0,
+          "accuracy": 0.0
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 0,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 100.0,
+          "meanSeconds": 21.2,
+          "accuracy": 0.0
+        }
+      },
+      "clonedValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.84,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 5.08,
+          "accuracy": 0.7826
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 15.17,
+          "meanSeconds": 4.64,
+          "accuracy": 0.8372
+        }
+      },
+      "ppoValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.84,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 5.07,
+          "accuracy": 0.7826
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 15.0,
+          "meanSeconds": 4.54,
+          "accuracy": 0.8571
+        }
+      },
+      "heldOutTest": {
+        "stationary": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.87,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 5.78,
+          "accuracy": 0.6906
+        },
+        "sparring": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 28.66,
+          "meanSeconds": 4.96,
+          "accuracy": 0.7869
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "selectedStage": "behaviour-cloning+ppo",
+      "ppoDecisions": 65536,
+      "baselineValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 12,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 120.0,
+          "accuracy": 0.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 12,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 120.0,
+          "accuracy": 0.0
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 0,
+          "draws": 0,
+          "winRate": 0.0,
+          "meanDamage": 0.0,
+          "meanDamageTaken": 100.0,
+          "meanSeconds": 10.94,
+          "accuracy": 0.0
+        }
+      },
+      "clonedValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.83,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 4.83,
+          "accuracy": 0.8182
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 11,
+          "draws": 0,
+          "winRate": 0.9166666666666666,
+          "meanDamage": 97.92,
+          "meanDamageTaken": 20.5,
+          "meanSeconds": 4.83,
+          "accuracy": 0.7955
+        }
+      },
+      "ppoValidation": {
+        "stationary": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.83,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 5.07,
+          "accuracy": 0.7826
+        },
+        "sparring": {
+          "matches": 12,
+          "wins": 12,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 18.25,
+          "meanSeconds": 4.77,
+          "accuracy": 0.8182
+        }
+      },
+      "heldOutTest": {
+        "stationary": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 3.86,
+          "accuracy": 1.0
+        },
+        "strafer": {
+          "matches": 32,
+          "wins": 32,
+          "draws": 0,
+          "winRate": 1.0,
+          "meanDamage": 100.0,
+          "meanDamageTaken": 0.0,
+          "meanSeconds": 5.72,
+          "accuracy": 0.7007
+        },
+        "sparring": {
+          "matches": 32,
+          "wins": 31,
+          "draws": 0,
+          "winRate": 0.96875,
+          "meanDamage": 99.25,
+          "meanDamageTaken": 33.88,
+          "meanSeconds": 5.06,
+          "accuracy": 0.7661
+        }
+      }
+    }
+  ],
+  "selectedSeed": 7,
+  "selectedStage": "behaviour-cloning+ppo",
+  "wallSeconds": 43.8012647000005,
+  "onnxMaxLogitError": 6.67572021484375e-06,
+  "limitations": [
+    "Small fixed arena and opponent pool; not evidence of general competitive strength.",
+    "No cloud costs measured; benchmark is on the local machine.",
+    "Aim actions are offsets from visible opponent bearing, not unrestricted absolute angles.",
+    "Training is bootstrapped by scripted demonstrations; PPO improvement is reported separately."
+  ]
+}

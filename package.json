@@ -1,0 +1,32 @@
+{
+  "name": "bot-battles",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && dotnet build server/BotBattles.Server/BotBattles.Server.csproj",
+    "test": "dotnet run --project tests/BotBattles.Simulation.Tests/BotBattles.Simulation.Tests.csproj",
+    "test:integration": "node scripts/smoke.mjs",
+    "test:studio": "node scripts/studio-smoke.mjs",
+    "test:platform": "node scripts/platform-smoke.mjs",
+    "test:server": "node scripts/test-server.mjs",
+    "start:lan": "dotnet run --project server/BotBattles.Server/BotBattles.Server.csproj --no-build --no-launch-profile -- --urls http://0.0.0.0:5080",
+    "test:inference": "dotnet run --project tests/BotBattles.Inference.Tests/BotBattles.Inference.Tests.csproj",
+    "build:worker": "dotnet build server/BotBattles.Worker/BotBattles.Worker.csproj -c Release",
+    "start": "dotnet run --project server/BotBattles.Server/BotBattles.Server.csproj --no-launch-profile -- --urls http://127.0.0.1:5080"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5",
+    "ws": "^8.18.0"
+  }
+}

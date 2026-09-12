@@ -1,0 +1,26 @@
+{
+  "modelSha256": "a826d1ac414a026728a986d63ac9fc392e74550ce6e6f715b5b1098fffb5a2f7",
+  "seedRange": [
+    70000,
+    70031
+  ],
+  "usedForTrainingOrSelection": false,
+  "opponents": {
+    "rusher": {
+      "matches": 32,
+      "wins": 16,
+      "draws": 0,
+      "meanDamage": 86.21875,
+      "meanDamageTaken": 86.71875,
+      "meanSeconds": 4.401041666666666
+    },
+    "sniper": {
+      "matches": 32,
+      "wins": 4,
+      "draws": 0,
+      "meanDamage": 35.03125,
+      "meanDamageTaken": 88.75,
+      "meanSeconds": 10.113541666666666
+    }
+  }
+}

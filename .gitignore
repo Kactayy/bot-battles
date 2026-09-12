@@ -1,0 +1,12 @@
+node_modules/
+dist/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.log
+.env
+.venv/
+__pycache__/
+data/
+training/runs/

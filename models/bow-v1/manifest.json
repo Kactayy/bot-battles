@@ -1,0 +1,17 @@
+{
+  "id": "bow-v1",
+  "name": "Bow apprentice",
+  "rulesVersion": "bow-arena-v1",
+  "contractVersion": "bow-policy-v1",
+  "observationSize": 48,
+  "actionSizes": [
+    9,
+    25,
+    2
+  ],
+  "decisionTicks": 4,
+  "sha256": "a826d1ac414a026728a986d63ac9fc392e74550ce6e6f715b5b1098fffb5a2f7",
+  "seed": 7,
+  "stage": "behaviour-cloning+ppo",
+  "createdAt": "2026-09-11T01:35:01Z"
+}
